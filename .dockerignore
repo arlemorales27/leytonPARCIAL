@@ -1,0 +1,15 @@
+target/
+.git/
+.gitignore
+.gitattributes
+.idea/
+.vscode/
+*.iml
+*.log
+logs/
+tmp/
+temp/
+node_modules/
+.DS_Store
+README.md
+HELP.md
